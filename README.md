@@ -154,5 +154,5 @@ The bundled upstream mod icon is a modified composition of icons by Lorc and Del
 
 ## AI assistance
 
-AI tools assisted with the Minecraft 1.21.1 compatibility port, documentation and release preparation, and the separate port project logo. The maintainer reviewed the result.
+AI tools assisted with the Minecraft 1.21.1 compatibility port, documentation, release preparation, and the separate port project logo. The CurseForge avatar uses the upstream icon with the attribution above. The maintainer reviewed the result.
 
